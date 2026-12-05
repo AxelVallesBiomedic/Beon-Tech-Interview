@@ -1,0 +1,55 @@
+Bug #1
+
+○ Title 
+    Products show misleading images in products page (All Items).
+
+○ Description 
+    When the Products Page (All Products) loads in your browser, the wrong Image is shown
+    for the products.
+    Testing details:
+        Browser: Google Chrome version: 158.0.8127.88 
+        OS: Windows 11 (PC)
+        Build version: 12345
+
+
+○ Steps to Reproduce 
+    1.- Open your Browser and search for https://www.saucedemo.com/ .
+    2.- LogIn to your user using valid credentials (Using Problem_User in this scenario).
+    3.- After Login you should land on Products page, or click on the "Menu" option at the top-left, and click on the "All Items" option.
+
+○ Expected vs Actual Results
+    Expected: The images of each product should show the product mentioned in the side description.
+
+    Actual: A picture of a Dog holding a ball can be seen on each product showing.
+
+
+○ Severity 
+    Medium (The image is misleading and could impact interest in the product, but it doesn't stop regular operations, could be considered low severity if coupled with medium priority).
+
+Bug #2
+
+○ Title 
+    Products filter option is stuck on default filter
+
+○ Description 
+    When a different option is selected in the filter on the Products Page (All Products),  the same filter is selected.
+    Testing details:
+        Browser: Google Chrome version: 158.0.8127.88 
+        OS: Windows 11 (PC)
+        Build version: 12345
+
+○ Steps to Reproduce 
+    1.- Open your Browser and search for https://www.saucedemo.com/ .
+    2.- LogIn to your user using valid credentials (Using Problem_User in this scenario).
+    3.- After Login you should land on Products page, or click on the "Menu" option at the  top-left, and click on the "All Items" option.
+    4.- Click on the filter menu at the top-right of the page.
+    5.- Select a different filter than the one currently applied and click it.
+
+○ Expected vs Actual Results
+    Expected: The products are filtered according to the new filter selected
+
+    Actual: The same filter is selected and no change occurs in the page.
+
+
+○ Severity 
+    low (The products can still be searched and selected, could increase in severity if many more products are added).
